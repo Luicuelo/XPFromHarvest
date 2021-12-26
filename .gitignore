@@ -23,3 +23,8 @@ run
 
 # Files from Forge MDK
 forge*changelog.txt
+
+## Working copy only (never committed)
+*.zip
+/libs/*.jar
+/jar
